@@ -1,0 +1,1431 @@
+{
+  "voice": "en_US-ljspeech-high",
+  "engine": "piper",
+  "source": "huggingface.co/rhasspy/piper-voices en/en_US/ljspeech/high",
+  "format": "mp3 32 kbps mono 22050 Hz",
+  "name": "lines with {name} are recorded without the name",
+  "lines": [
+    {
+      "lesson": "m1-l1",
+      "step": 0,
+      "kind": "say",
+      "text": "Hi! Every trader in the world looks at a screen like this. Today you'll learn to read it.",
+      "raw": "Hi {name}! Every trader in the world looks at a screen like this. Today you'll learn to read it.",
+      "file": "d3cf7805078b7868f969c828.mp3",
+      "ms": 6072
+    },
+    {
+      "lesson": "m1-l1",
+      "step": 1,
+      "kind": "say",
+      "text": "Left is the past. Right is now. Time always moves this way.",
+      "raw": "Left is the past. Right is now. Time always moves this way.",
+      "file": "9ef52b417639eab2bcc777a8.mp3",
+      "ms": 4307
+    },
+    {
+      "lesson": "m1-l1",
+      "step": 2,
+      "kind": "say",
+      "text": "The numbers on the right are the price. Higher on the screen means a higher price.",
+      "raw": "The numbers on the right are the price. Higher on the screen means a higher price.",
+      "file": "8a234db0dfb812f9755861bc.mp3",
+      "ms": 4725
+    },
+    {
+      "lesson": "m1-l1",
+      "step": 3,
+      "kind": "say",
+      "text": "Each little bar is a candle. It shows the price during one period of time. We'll open one up in the next lesson.",
+      "raw": "Each little bar is a candle. It shows the price during one period of time. We'll open one up in the next lesson.",
+      "file": "4dda5520b726b82d87e12801.mp3",
+      "ms": 6978
+    },
+    {
+      "lesson": "m1-l1",
+      "step": 4,
+      "kind": "say",
+      "text": "Every price is a deal between a buyer and a seller. When more people want to buy, the price goes up.",
+      "raw": "Every price is a deal between a buyer and a seller. When more people want to buy, the price goes up.",
+      "file": "e99a1c5bba76e1569fd40f3e.mp3",
+      "ms": 6316
+    },
+    {
+      "lesson": "m1-l1",
+      "step": 5,
+      "kind": "say",
+      "text": "Look here: price kept climbing. Buyers were stronger. They pushed the price up.",
+      "raw": "Look here: price kept climbing. Buyers were stronger. They pushed the price up.",
+      "file": "21af41d95d9b2039fa277fef.mp3",
+      "ms": 4772
+    },
+    {
+      "lesson": "m1-l1",
+      "step": 6,
+      "kind": "say",
+      "text": "Notice: it never goes in a straight line. A small step back… then up again.",
+      "raw": "Notice: it never goes in a straight line. A small step back… then up again.",
+      "file": "12502c68919cca2988dd7d71.mp3",
+      "ms": 5108
+    },
+    {
+      "lesson": "m1-l1",
+      "step": 7,
+      "kind": "say",
+      "text": "And here, sellers took control. The price fell.",
+      "raw": "And here, sellers took control. The price fell.",
+      "file": "d0c6ab32a391e735fd5cb141.mp3",
+      "ms": 2670
+    },
+    {
+      "lesson": "m1-l1",
+      "step": 8,
+      "kind": "say",
+      "text": "Your turn. Tap the highest point of the chart.",
+      "raw": "Your turn. Tap the highest point of the chart.",
+      "file": "76759fb94c2ac2747ccde7eb.mp3",
+      "ms": 2635
+    },
+    {
+      "lesson": "m1-l1",
+      "step": 8,
+      "kind": "right",
+      "text": "Yes! That's the moment buyers were strongest.",
+      "raw": "Yes! That's the moment buyers were strongest.",
+      "file": "27bff5cf0a666289d0092b73.mp3",
+      "ms": 2856
+    },
+    {
+      "lesson": "m1-l1",
+      "step": 8,
+      "kind": "wrong",
+      "text": "Close! Look a little higher… try again.",
+      "raw": "Close! Look a little higher… try again.",
+      "file": "62ec965cf3d2434c172ce586.mp3",
+      "ms": 2496
+    },
+    {
+      "lesson": "m1-l1",
+      "step": 9,
+      "kind": "say",
+      "text": "Well done! A chart is simply the story of buyers and sellers. Next lesson: what's inside one candle.",
+      "raw": "Well done! A chart is simply the story of buyers and sellers. Next lesson: what's inside one candle.",
+      "file": "8eeb08332ceaffa41e3f78b6.mp3",
+      "ms": 6908
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 0,
+      "kind": "say",
+      "text": "Remember the highest point from last lesson? Let's look inside that candle.",
+      "raw": "Remember the highest point from last lesson? Let's look inside that candle.",
+      "file": "c9eb4b715c30b518696272d8.mp3",
+      "ms": 4331
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 1,
+      "kind": "say",
+      "text": "A candle shows how price moved during one period of time. Here, one hour: from 13:00 to 14:00.",
+      "raw": "A candle shows how price moved during one period of time. Here, one hour: from 13:00 to 14:00.",
+      "file": "a430e6f05095f6b3f263b6fb.mp3",
+      "ms": 8893
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 2,
+      "kind": "say",
+      "text": "The open is the price at the start of the hour. Here.",
+      "raw": "The open is the price at the start of the hour. Here.",
+      "file": "ad4cfa598554b6c744f804c1.mp3",
+      "ms": 3123
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 3,
+      "kind": "say",
+      "text": "The close is the price at the end of the hour. Here.",
+      "raw": "The close is the price at the end of the hour. Here.",
+      "file": "8322130b515307b413096147.mp3",
+      "ms": 2891
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 4,
+      "kind": "say",
+      "text": "The close is higher than the open, so the candle is green. Buyers won this hour.",
+      "raw": "The close is higher than the open, so the candle is green. Buyers won this hour.",
+      "file": "7cda084d88ee4bdf3c3ba9f1.mp3",
+      "ms": 4981
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 5,
+      "kind": "say",
+      "text": "The body is the thick part. It goes from the open to the close.",
+      "raw": "The body is the thick part. It goes from the open to the close.",
+      "file": "42e5cf5ac06c534ef77550d1.mp3",
+      "ms": 3924
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 6,
+      "kind": "say",
+      "text": "Now a red candle. The close is lower than the open, so sellers won this hour.",
+      "raw": "Now a red candle. The close is lower than the open, so sellers won this hour.",
+      "file": "1c380d8b5837dc0943126410.mp3",
+      "ms": 4772
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 7,
+      "kind": "say",
+      "text": "So on a red candle, the open is at the top of the body.",
+      "raw": "So on a red candle, the open is at the top of the body.",
+      "file": "8f8796889d944b328d783fcd.mp3",
+      "ms": 3553
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 8,
+      "kind": "say",
+      "text": "The wicks are the thin lines above and below the body.",
+      "raw": "The wicks are the thin lines above and below the body.",
+      "file": "cd67fe275f892f40f709dbb3.mp3",
+      "ms": 3019
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 9,
+      "kind": "say",
+      "text": "The top of the wick is the highest price of the hour. The bottom is the lowest.",
+      "raw": "The top of the wick is the highest price of the hour. The bottom is the lowest.",
+      "file": "a004177994212e029465f40e.mp3",
+      "ms": 4389
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 10,
+      "kind": "say",
+      "text": "Your turn: tap the close of this red candle.",
+      "raw": "Your turn: tap the close of this red candle.",
+      "file": "eabb10751174224b85d5346c.mp3",
+      "ms": 2635
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 10,
+      "kind": "right",
+      "text": "Yes! On a red candle, the close is at the bottom of the body.",
+      "raw": "Yes! On a red candle, the close is at the bottom of the body.",
+      "file": "781edfbc066b40cd3295f7b3.mp3",
+      "ms": 3738
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 10,
+      "kind": "wrong",
+      "text": "Not quite. The close is where the hour ended: the bottom of the thick red body. Try again.",
+      "raw": "Not quite. The close is where the hour ended: the bottom of the thick red body. Try again.",
+      "file": "10fb3c52878c2817c2cd7f2c.mp3",
+      "ms": 5387
+    },
+    {
+      "lesson": "m1-l2",
+      "step": 11,
+      "kind": "say",
+      "text": "Well done! Every candle shows four prices: open, high, low, close. Next: timeframes.",
+      "raw": "Well done! Every candle shows four prices: open, high, low, close. Next: timeframes.",
+      "file": "4767596938668747d020d95f.mp3",
+      "ms": 6525
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 0,
+      "kind": "say",
+      "text": "A timeframe is how much time one candle shows. Let's see why it matters.",
+      "raw": "A timeframe is how much time one candle shows. Let's see why it matters.",
+      "file": "5bb8f4ad82eb411fd0889976.mp3",
+      "ms": 4876
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 1,
+      "kind": "say",
+      "text": "Until now, each candle was one hour. That is the 1-hour timeframe, called H1: H for hours.",
+      "raw": "Until now, each candle was one hour. That is the 1-hour timeframe, called H1: H for hours.",
+      "file": "e453d9ca2828509f28f53304.mp3",
+      "ms": 7744
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 2,
+      "kind": "say",
+      "text": "Look at these four hours, from 20:00 to 00:00. On H1, that is four candles.",
+      "raw": "Look at these four hours, from 20:00 to 00:00. On H1, that is four candles.",
+      "file": "3fed534db63320adacadbf46.mp3",
+      "ms": 7755
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 3,
+      "kind": "say",
+      "text": "Now each candle is 15 minutes. That is M15: M for minutes.",
+      "raw": "Now each candle is 15 minutes. That is M15: M for minutes.",
+      "file": "6b55e8df7c368fa802f15a37.mp3",
+      "ms": 4957
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 4,
+      "kind": "say",
+      "text": "The same four hours are now 16 candles. You see much more detail.",
+      "raw": "The same four hours are now 16 candles. You see much more detail.",
+      "file": "2f655fbb322a27b783c58bc0.mp3",
+      "ms": 4644
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 5,
+      "kind": "say",
+      "text": "Now each candle is 4 hours: H4. The same four hours are just one candle.",
+      "raw": "Now each candle is 4 hours: H4. The same four hours are just one candle.",
+      "file": "2b2799cf15a27a553f3b548c.mp3",
+      "ms": 5840
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 6,
+      "kind": "say",
+      "text": "Back to the four 1-hour candles. The first one opens here. The last one closes here.",
+      "raw": "Back to the four 1-hour candles. The first one opens here. The last one closes here.",
+      "file": "5b38ebb1a809e87bccbedbd0.mp3",
+      "ms": 5538
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 7,
+      "kind": "say",
+      "text": "The 4-hour candle opens and closes at those same prices.",
+      "raw": "The 4-hour candle opens and closes at those same prices.",
+      "file": "1c46a0d59639402be09fc2a6.mp3",
+      "ms": 4377
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 8,
+      "kind": "say",
+      "text": "Its top is the highest price of the four hours. Its bottom is the lowest.",
+      "raw": "Its top is the highest price of the four hours. Its bottom is the lowest.",
+      "file": "e36216b082506532b4b5077e.mp3",
+      "ms": 4679
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 9,
+      "kind": "say",
+      "text": "On M15 you see every small up and down. It is hard to see where price is really going.",
+      "raw": "On M15 you see every small up and down. It is hard to see where price is really going.",
+      "file": "11f53c83cbd752add7201d65.mp3",
+      "ms": 6815
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 10,
+      "kind": "say",
+      "text": "On H4, the direction is easy to see: up, then down.",
+      "raw": "On H4, the direction is easy to see: up, then down.",
+      "file": "3697e05f9c895f670708886e.mp3",
+      "ms": 4807
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 11,
+      "kind": "say",
+      "text": "Your turn: tap the 4-hour candle with the highest point.",
+      "raw": "Your turn: tap the 4-hour candle with the highest point.",
+      "file": "6f66e2bc76040b1238312749.mp3",
+      "ms": 3425
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 11,
+      "kind": "right",
+      "text": "Yes! The peak from Lesson 1 is inside this one candle.",
+      "raw": "Yes! The peak from Lesson 1 is inside this one candle.",
+      "file": "fc36fc47569f2a0782e5822b.mp3",
+      "ms": 3541
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 11,
+      "kind": "wrong",
+      "text": "Not quite. Look for the candle whose wick goes highest. Try again.",
+      "raw": "Not quite. Look for the candle whose wick goes highest. Try again.",
+      "file": "c2640c2bb2e91a4ed4335ae1.mp3",
+      "ms": 4249
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 12,
+      "kind": "say",
+      "text": "On any trading app, you choose the timeframe yourself. Start on H4 to see the direction.",
+      "raw": "On any trading app, you choose the timeframe yourself. Start on H4 to see the direction.",
+      "file": "85cbea81693303b6087e5b2c.mp3",
+      "ms": 5550
+    },
+    {
+      "lesson": "m1-l3",
+      "step": 13,
+      "kind": "say",
+      "text": "Well done! Big candles show the direction. Small candles show the details. Next: trends.",
+      "raw": "Well done! Big candles show the direction. Small candles show the details. Next: trends.",
+      "file": "6a8a322996203558ae5b4cc9.mp3",
+      "ms": 5735
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 0,
+      "kind": "say",
+      "text": "A trend is the direction price keeps moving: up, down, or sideways. Let's learn to see it.",
+      "raw": "A trend is the direction price keeps moving: up, down, or sideways. Let's learn to see it.",
+      "file": "32285b2de59e9185819a154a.mp3",
+      "ms": 6095
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 1,
+      "kind": "say",
+      "text": "This line shows the direction: up. The candles move in waves around it.",
+      "raw": "This line shows the direction: up. The candles move in waves around it.",
+      "file": "4db8cdb6bc394919f40cb344.mp3",
+      "ms": 4377
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 2,
+      "kind": "say",
+      "text": "A turning point is where price stops and turns around. I join the big ones, the turns you see from far away.",
+      "raw": "A turning point is where price stops and turns around. I join the big ones, the turns you see from far away.",
+      "file": "05908668f10c3b436a4d8d15.mp3",
+      "ms": 7140
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 3,
+      "kind": "say",
+      "text": "The bottoms of the waves are called lows. The tops are called highs.",
+      "raw": "The bottoms of the waves are called lows. The tops are called highs.",
+      "file": "a4683d5fb07f64733287e12c.mp3",
+      "ms": 3831
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 4,
+      "kind": "say",
+      "text": "Low 2 is higher than Low 1. The sellers could not push the price as low as before.",
+      "raw": "Low 2 is higher than Low 1. The sellers could not push the price as low as before.",
+      "file": "86470f423190bb9576eb31f1.mp3",
+      "ms": 4772
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 5,
+      "kind": "say",
+      "text": "Low 3 is higher again. A low above the last low is a higher low.",
+      "raw": "Low 3 is higher again. A low above the last low is a higher low.",
+      "file": "9d43f3d7e65fc352dc036568.mp3",
+      "ms": 4447
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 6,
+      "kind": "say",
+      "text": "The highs rise too. These are higher highs.",
+      "raw": "The highs rise too. These are higher highs.",
+      "file": "3bea447aa1a7b69b4256dbd7.mp3",
+      "ms": 2763
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 7,
+      "kind": "say",
+      "text": "Higher highs and higher lows: an uptrend. Buyers are in control.",
+      "raw": "Higher highs and higher lows: an uptrend. Buyers are in control.",
+      "file": "a7e22d365df0394136198f0f.mp3",
+      "ms": 4122
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 8,
+      "kind": "say",
+      "text": "Here is a different chart, going the other way. Each high is lower than the last: lower highs.",
+      "raw": "Here is a different chart, going the other way. Each high is lower than the last: lower highs.",
+      "file": "64828ed5cee693c73e548b56.mp3",
+      "ms": 6444
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 9,
+      "kind": "say",
+      "text": "The lows fall too: lower lows.",
+      "raw": "The lows fall too: lower lows.",
+      "file": "3dba9d97c7d2510b508ef2f8.mp3",
+      "ms": 2322
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 10,
+      "kind": "say",
+      "text": "Lower highs and lower lows: a downtrend. Sellers are in control.",
+      "raw": "Lower highs and lower lows: a downtrend. Sellers are in control.",
+      "file": "6bc85069a328c2085428984f.mp3",
+      "ms": 4748
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 11,
+      "kind": "say",
+      "text": "Here price bounces between a floor and a ceiling, again and again.",
+      "raw": "Here price bounces between a floor and a ceiling, again and again.",
+      "file": "96d7eaaa867b0e2d84316342.mp3",
+      "ms": 4261
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 12,
+      "kind": "say",
+      "text": "It goes nowhere. This is sideways, also called a range.",
+      "raw": "It goes nowhere. This is sideways, also called a range.",
+      "file": "fd0660af8e77fe360a3966c4.mp3",
+      "ms": 3796
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 13,
+      "kind": "say",
+      "text": "Your turn: on the zigzag line, tap the newest higher low.",
+      "raw": "Your turn: on the zigzag line, tap the newest higher low.",
+      "file": "09979efcfdefe044076a3820.mp3",
+      "ms": 3680
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 13,
+      "kind": "right",
+      "text": "Yes! While the lows keep rising, the uptrend is alive.",
+      "raw": "Yes! While the lows keep rising, the uptrend is alive.",
+      "file": "07a042c8ed85a376d4faf68e.mp3",
+      "ms": 3913
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 13,
+      "kind": "wrong",
+      "text": "Not quite. Follow the zigzag line and tap its last bottom. Try again.",
+      "raw": "Not quite. Follow the zigzag line and tap its last bottom. Try again.",
+      "file": "93fc9176fa673463c6ee57ba.mp3",
+      "ms": 4934
+    },
+    {
+      "lesson": "m1-l4",
+      "step": 14,
+      "kind": "say",
+      "text": "Well done! Join the turning points and compare them, two by two. Now practise on 3 new charts.",
+      "raw": "Well done! Join the turning points and compare them, two by two. Now practise on 3 new charts.",
+      "file": "6300a72a6a798a6f996aa127.mp3",
+      "ms": 5968
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 0,
+      "kind": "say",
+      "text": "Hi, price often stops falling at the same place, again and again. Today you will learn to spot that place.",
+      "raw": "Hi {name}, price often stops falling at the same place, again and again. Today you will learn to spot that place.",
+      "file": "ae0b9cb71fd5214c552b0f1d.mp3",
+      "ms": 7314
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 1,
+      "kind": "say",
+      "text": "Here price was falling…",
+      "raw": "Here price was falling…",
+      "file": "ec4547affc70bc4807c961da.mp3",
+      "ms": 1416
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 2,
+      "kind": "say",
+      "text": "…and here it stopped and bounced.",
+      "raw": "…and here it stopped and bounced.",
+      "file": "8f96f78c4a7944933314a01c.mp3",
+      "ms": 1811
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 3,
+      "kind": "say",
+      "text": "Later it came back down, and stopped at almost the same price.",
+      "raw": "Later it came back down, and stopped at almost the same price.",
+      "file": "7f26ba198196c588f7cd1870.mp3",
+      "ms": 4122
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 4,
+      "kind": "say",
+      "text": "Join those lows with a line. That line is called support: a floor under the price.",
+      "raw": "Join those lows with a line. That line is called support: a floor under the price.",
+      "file": "3edb708b89691e69e59ca4d5.mp3",
+      "ms": 5074
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 5,
+      "kind": "say",
+      "text": "Support is a zone, not one exact price. Wicks often poke through it a little.",
+      "raw": "Support is a zone, not one exact price. Wicks often poke through it a little.",
+      "file": "d415519dec3c7c952a7c0b1f.mp3",
+      "ms": 5085
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 6,
+      "kind": "say",
+      "text": "Why does it work? At that price many traders think it's cheap and buy, and their buying stops the fall.",
+      "raw": "Why does it work? At that price many traders think it's cheap and buy, and their buying stops the fall.",
+      "file": "0298434eaf0e7f1e5ac55bda.mp3",
+      "ms": 6211
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 7,
+      "kind": "say",
+      "text": "The more times price bounces from a support, the more traders watch it.",
+      "raw": "The more times price bounces from a support, the more traders watch it.",
+      "file": "d6933e9eadff6488215e691e.mp3",
+      "ms": 4400
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 8,
+      "kind": "say",
+      "text": "Your turn: tap the last bounce.",
+      "raw": "Your turn: tap the last bounce.",
+      "file": "bd6e0b181846ebdabfe505fc.mp3",
+      "ms": 2229
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 8,
+      "kind": "right",
+      "text": "Yes! Again and again, price bounced on the same floor.",
+      "raw": "Yes! Again and again, price bounced on the same floor.",
+      "file": "a234d32182ecdf17ea7fd099.mp3",
+      "ms": 3959
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 8,
+      "kind": "wrong",
+      "text": "Not quite. The last bounce is the newest time price stopped at the floor. Try again.",
+      "raw": "Not quite. The last bounce is the newest time price stopped at the floor. Try again.",
+      "file": "93323858bb9aeda2876be807.mp3",
+      "ms": 5306
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 9,
+      "kind": "say",
+      "text": "After that, price kept bouncing on the floor, then climbed away.",
+      "raw": "After that, price kept bouncing on the floor, then climbed away.",
+      "file": "ad32a853cf220c0e2cfa1af5.mp3",
+      "ms": 4180
+    },
+    {
+      "lesson": "m2-l1",
+      "step": 10,
+      "kind": "say",
+      "text": "Support is a floor where buyers step in. Next: its twin, the ceiling.",
+      "raw": "Support is a floor where buyers step in. Next: its twin, the ceiling.",
+      "file": "c946a53231c4114d6f4737bf.mp3",
+      "ms": 4818
+    },
+    {
+      "lesson": "m2-l2",
+      "step": 0,
+      "kind": "say",
+      "text": "Last time: a floor. Today, the ceiling.",
+      "raw": "Last time: a floor. Today, the ceiling.",
+      "file": "beb93a5cb829756fda402797.mp3",
+      "ms": 2926
+    },
+    {
+      "lesson": "m2-l2",
+      "step": 1,
+      "kind": "say",
+      "text": "Price was climbing…",
+      "raw": "Price was climbing…",
+      "file": "101906415385febe6a6b2f87.mp3",
+      "ms": 1115
+    },
+    {
+      "lesson": "m2-l2",
+      "step": 2,
+      "kind": "say",
+      "text": "…and three times it was pushed back down from the same height.",
+      "raw": "…and three times it was pushed back down from the same height.",
+      "file": "ec3c8a7303278a942559ccc5.mp3",
+      "ms": 3123
+    },
+    {
+      "lesson": "m2-l2",
+      "step": 3,
+      "kind": "say",
+      "text": "That line is resistance: a ceiling above the price.",
+      "raw": "That line is resistance: a ceiling above the price.",
+      "file": "6c2c7687af529ee7b05a5a6f.mp3",
+      "ms": 3576
+    },
+    {
+      "lesson": "m2-l2",
+      "step": 4,
+      "kind": "say",
+      "text": "Like support, it is a zone. Later, wicks poked above it, but the candles closed back under.",
+      "raw": "Like support, it is a zone. Later, wicks poked above it, but the candles closed back under.",
+      "file": "43d82f75c0d300fa9ccaff38.mp3",
+      "ms": 6351
+    },
+    {
+      "lesson": "m2-l2",
+      "step": 5,
+      "kind": "say",
+      "text": "Here many traders think the price is expensive, so they sell. Their selling stops the climb.",
+      "raw": "Here many traders think the price is expensive, so they sell. Their selling stops the climb.",
+      "file": "d93c088c81728c79dfa1593e.mp3",
+      "ms": 5306
+    },
+    {
+      "lesson": "m2-l2",
+      "step": 6,
+      "kind": "say",
+      "text": "Remember the sideways chart? It was price bouncing between support and resistance.",
+      "raw": "Remember the sideways chart? It was price bouncing between support and resistance.",
+      "file": "0265e66ff3da537002250a76.mp3",
+      "ms": 4876
+    },
+    {
+      "lesson": "m2-l2",
+      "step": 7,
+      "kind": "say",
+      "text": "Your turn: tap the first time price was pushed down from the ceiling.",
+      "raw": "Your turn: tap the first time price was pushed down from the ceiling.",
+      "file": "e5d6adaec675e446f9720f1b.mp3",
+      "ms": 4075
+    },
+    {
+      "lesson": "m2-l2",
+      "step": 7,
+      "kind": "right",
+      "text": "Yes! That is where sellers first stopped the climb.",
+      "raw": "Yes! That is where sellers first stopped the climb.",
+      "file": "f5044f67aa62e030bfb5870f.mp3",
+      "ms": 2949
+    },
+    {
+      "lesson": "m2-l2",
+      "step": 7,
+      "kind": "wrong",
+      "text": "Not quite. Look along the ceiling, from the left, for the first high that touched it. Try again.",
+      "raw": "Not quite. Look along the ceiling, from the left, for the first high that touched it. Try again.",
+      "file": "cacbf88b866a9422ba872b6e.mp3",
+      "ms": 5561
+    },
+    {
+      "lesson": "m2-l2",
+      "step": 8,
+      "kind": "say",
+      "text": "Support below, resistance above. Both are called price levels. Next: what happens when price breaks through.",
+      "raw": "Support below, resistance above. Both are called price levels. Next: what happens when price breaks through.",
+      "file": "49076f00128d8ca6a60543c6.mp3",
+      "ms": 6664
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 0,
+      "kind": "say",
+      "text": "Levels don't hold forever. Today: when price breaks through, and when it only pretends to.",
+      "raw": "Levels don't hold forever. Today: when price breaks through, and when it only pretends to.",
+      "file": "2aad725e0e0bf23bf1165b71.mp3",
+      "ms": 5387
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 1,
+      "kind": "say",
+      "text": "Price was stuck in a range.",
+      "raw": "Price was stuck in a range.",
+      "file": "5eb212d99bfeaf37f49ac05f.mp3",
+      "ms": 1823
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 2,
+      "kind": "say",
+      "text": "Then this candle closed above the ceiling. That's a breakout.",
+      "raw": "Then this candle closed above the ceiling. That's a breakout.",
+      "file": "ff0793f3242705d67c178863.mp3",
+      "ms": 3820
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 3,
+      "kind": "say",
+      "text": "And price kept going. Buyers had won the fight at the ceiling.",
+      "raw": "And price kept going. Buyers had won the fight at the ceiling.",
+      "file": "d742c587c95ed793c8c2196d.mp3",
+      "ms": 3437
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 4,
+      "kind": "say",
+      "text": "Earlier, a wick poked above the ceiling, but the candle closed back below. A real breakout closes beyond the level.",
+      "raw": "Earlier, a wick poked above the ceiling, but the candle closed back below. A real breakout closes beyond the level.",
+      "file": "b89404e1d69ae6d34d7df731.mp3",
+      "ms": 6966
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 5,
+      "kind": "say",
+      "text": "Now this one.",
+      "raw": "Now this one.",
+      "file": "5be9e20fb3d138d388b3fe2d.mp3",
+      "ms": 929
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 6,
+      "kind": "say",
+      "text": "Price went above the ceiling, and even closed above it…",
+      "raw": "Price went above the ceiling, and even closed above it…",
+      "file": "fdd027f84181e44f1432c72b.mp3",
+      "ms": 3181
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 7,
+      "kind": "say",
+      "text": "…but it did not keep going. It fell back inside: a false breakout.",
+      "raw": "…but it did not keep going. It fell back inside: a false breakout.",
+      "file": "c6e64b71d6e705835b821c27.mp3",
+      "ms": 4621
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 8,
+      "kind": "say",
+      "text": "People who bought up there now see the price below what they paid.",
+      "raw": "People who bought up there now see the price below what they paid.",
+      "file": "c54cd678456e1ff1e9047e2d.mp3",
+      "ms": 3216
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 9,
+      "kind": "say",
+      "text": "So you need two clues: a close beyond the level, and price that keeps going. Later you will learn a third.",
+      "raw": "So you need two clues: a close beyond the level, and price that keeps going. Later you will learn a third.",
+      "file": "b3c8bb3e284f5352f0c98730.mp3",
+      "ms": 6722
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 10,
+      "kind": "say",
+      "text": "Your turn: tap the candle that broke out.",
+      "raw": "Your turn: tap the candle that broke out.",
+      "file": "99f420f11855f992bd22fefc.mp3",
+      "ms": 2647
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 10,
+      "kind": "right",
+      "text": "Yes! It closed above the ceiling, and price kept going.",
+      "raw": "Yes! It closed above the ceiling, and price kept going.",
+      "file": "7b24cba26d1332a59e367e7c.mp3",
+      "ms": 3808
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 10,
+      "kind": "wrong",
+      "text": "Not quite. Find the first candle that closed above the ceiling. Try again.",
+      "raw": "Not quite. Find the first candle that closed above the ceiling. Try again.",
+      "file": "66778da4e5f79780333ffbef.mp3",
+      "ms": 4447
+    },
+    {
+      "lesson": "m2-l3",
+      "step": 11,
+      "kind": "say",
+      "text": "A breakout closes beyond the level and keeps going. A false breakout falls back inside.",
+      "raw": "A breakout closes beyond the level and keeps going. A false breakout falls back inside.",
+      "file": "add0923269e20d0219deb4c8.mp3",
+      "ms": 6142
+    },
+    {
+      "lesson": "m2-l4",
+      "step": 0,
+      "kind": "say",
+      "text": "A broken level doesn't disappear. Often it changes job.",
+      "raw": "A broken level doesn't disappear. Often it changes job.",
+      "file": "182275efae6d3fc7701c2ce8.mp3",
+      "ms": 3646
+    },
+    {
+      "lesson": "m2-l4",
+      "step": 1,
+      "kind": "say",
+      "text": "Here's a support you know how to spot.",
+      "raw": "Here's a support you know how to spot.",
+      "file": "60daefa57525954ecf917197.mp3",
+      "ms": 2287
+    },
+    {
+      "lesson": "m2-l4",
+      "step": 2,
+      "kind": "say",
+      "text": "Then price broke below it.",
+      "raw": "Then price broke below it.",
+      "file": "e5deb7e1046e6cf9fbc81ca5.mp3",
+      "ms": 1625
+    },
+    {
+      "lesson": "m2-l4",
+      "step": 3,
+      "kind": "say",
+      "text": "Later, price climbed back to that same zone…",
+      "raw": "Later, price climbed back to that same zone…",
+      "file": "1a5767640a900967b6a4435d.mp3",
+      "ms": 3146
+    },
+    {
+      "lesson": "m2-l4",
+      "step": 4,
+      "kind": "say",
+      "text": "…and was pushed down. The old floor became a ceiling.",
+      "raw": "…and was pushed down. The old floor became a ceiling.",
+      "file": "0c8e348372028601c41b090d.mp3",
+      "ms": 3077
+    },
+    {
+      "lesson": "m2-l4",
+      "step": 5,
+      "kind": "say",
+      "text": "People who bought at the old floor lost money when it broke. When price comes back, many sell to get their money back.",
+      "raw": "People who bought at the old floor lost money when it broke. When price comes back, many sell to get their money back.",
+      "file": "d5c91e095808e56126189b68.mp3",
+      "ms": 6734
+    },
+    {
+      "lesson": "m2-l4",
+      "step": 6,
+      "kind": "say",
+      "text": "It works the other way too.",
+      "raw": "It works the other way too.",
+      "file": "a777b41686ccd11b42029123.mp3",
+      "ms": 1765
+    },
+    {
+      "lesson": "m2-l4",
+      "step": 7,
+      "kind": "say",
+      "text": "Resistance broke, price came back to it, and bounced. The old ceiling became a floor.",
+      "raw": "Resistance broke, price came back to it, and bounced. The old ceiling became a floor.",
+      "file": "5c2337acb3fb76d08769dcb7.mp3",
+      "ms": 5492
+    },
+    {
+      "lesson": "m2-l4",
+      "step": 8,
+      "kind": "say",
+      "text": "Your turn: tap where price came back to the old support.",
+      "raw": "Your turn: tap where price came back to the old support.",
+      "file": "ae40ac0187be55b69ef4d809.mp3",
+      "ms": 3599
+    },
+    {
+      "lesson": "m2-l4",
+      "step": 8,
+      "kind": "right",
+      "text": "Yes! Price came back to the old floor, and it held as a ceiling.",
+      "raw": "Yes! Price came back to the old floor, and it held as a ceiling.",
+      "file": "20e70c9f9387cd784fc29a4b.mp3",
+      "ms": 4470
+    },
+    {
+      "lesson": "m2-l4",
+      "step": 8,
+      "kind": "wrong",
+      "text": "Not quite. Look after price broke below, where it climbs back to the zone. Try again.",
+      "raw": "Not quite. Look after price broke below, where it climbs back to the zone. Try again.",
+      "file": "db2e66be1f5c3f1d2ede8462.mp3",
+      "ms": 5538
+    },
+    {
+      "lesson": "m2-l4",
+      "step": 9,
+      "kind": "say",
+      "text": "Support can become resistance, and resistance can become support. That's Module 2 done: you can read price levels!",
+      "raw": "Support can become resistance, and resistance can become support. That's Module 2 done: you can read price levels!",
+      "file": "bab508d531f82eca94a258f4.mp3",
+      "ms": 7082
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 0,
+      "kind": "say",
+      "text": "To trade, you pick a direction. You can make money when price goes up, and also when it goes down.",
+      "raw": "To trade, you pick a direction. You can make money when price goes up, and also when it goes down.",
+      "file": "f64dfb0d5a8afc752e306a5d.mp3",
+      "ms": 5561
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 1,
+      "kind": "say",
+      "text": "If you think price will go up, you buy.",
+      "raw": "If you think price will go up, you buy.",
+      "file": "d7efa46d0225d7915ae1db80.mp3",
+      "ms": 2438
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 2,
+      "kind": "say",
+      "text": "Price went up, so this trade made money. Buying first is called going long.",
+      "raw": "Price went up, so this trade made money. Buying first is called going long.",
+      "file": "f2df72d153e4d0dcb758a33b.mp3",
+      "ms": 4528
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 3,
+      "kind": "say",
+      "text": "I picked the best spot looking back. In real life, nobody knows the bottom.",
+      "raw": "I picked the best spot looking back. In real life, nobody knows the bottom.",
+      "file": "4736e4b1264c803bbd8c974c.mp3",
+      "ms": 4969
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 4,
+      "kind": "say",
+      "text": "To end the trade, you sell. The gap between the two prices is your profit or loss.",
+      "raw": "To end the trade, you sell. The gap between the two prices is your profit or loss.",
+      "file": "1a2ba92bd48f399d64b356af.mp3",
+      "ms": 5317
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 5,
+      "kind": "say",
+      "text": "If you think price will go down, you sell first. In a trading app you can sell first without owning anything, then buy it back later.",
+      "raw": "If you think price will go down, you sell first. In a trading app you can sell first without owning anything, then buy it back later.",
+      "file": "c5506ec7cd7cc51a172f988f.mp3",
+      "ms": 7976
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 6,
+      "kind": "say",
+      "text": "Price fell, so this trade made money too. Selling first is called going short.",
+      "raw": "Price fell, so this trade made money too. Selling first is called going short.",
+      "file": "6d8556d91e4f0c72e4029eb0.mp3",
+      "ms": 5085
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 7,
+      "kind": "say",
+      "text": "Again, I picked this spot looking back. Nobody knows the top while it happens.",
+      "raw": "Again, I picked this spot looking back. Nobody knows the top while it happens.",
+      "file": "3e0c10d68ce051f90a33aabb.mp3",
+      "ms": 5074
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 8,
+      "kind": "say",
+      "text": "To end a short trade, you buy back. If price went down, you buy back cheaper.",
+      "raw": "To end a short trade, you buy back. If price went down, you buy back cheaper.",
+      "file": "cc341f205c11bd1ebb9db23f.mp3",
+      "ms": 5271
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 9,
+      "kind": "say",
+      "text": "If price goes the wrong way, you lose money. That is why Module 4 is all about risk.",
+      "raw": "If price goes the wrong way, you lose money. That is why Module 4 is all about risk.",
+      "file": "2ed285c8af1ed63e8ad620c9.mp3",
+      "ms": 6095
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 10,
+      "kind": "say",
+      "text": "Your turn: you went long here. Tap the highest point your trade reached.",
+      "raw": "Your turn: you went long here. Tap the highest point your trade reached.",
+      "file": "8662e4857f9a9004a80fc0cc.mp3",
+      "ms": 3692
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 10,
+      "kind": "right",
+      "text": "Yes! The higher price went, the more a long trade made.",
+      "raw": "Yes! The higher price went, the more a long trade made.",
+      "file": "c91bca10194e38ce77abf0ad.mp3",
+      "ms": 3483
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 10,
+      "kind": "wrong",
+      "text": "Not quite. Look after your buy, for the highest candle. Try again.",
+      "raw": "Not quite. Look after your buy, for the highest candle. Try again.",
+      "file": "ee75b2a60b6b95fd8839786f.mp3",
+      "ms": 4493
+    },
+    {
+      "lesson": "m3-l1",
+      "step": 11,
+      "kind": "say",
+      "text": "Long: buy, hoping price goes up. Short: sell, hoping price goes down. Next: the ways to place an order.",
+      "raw": "Long: buy, hoping price goes up. Short: sell, hoping price goes down. Next: the ways to place an order.",
+      "file": "7c8afeaca88f02fdfbc1fc18.mp3",
+      "ms": 7314
+    },
+    {
+      "lesson": "m3-l2",
+      "step": 0,
+      "kind": "say",
+      "text": "An order is your instruction to buy or sell. You can trade right now, or leave an order that waits.",
+      "raw": "An order is your instruction to buy or sell. You can trade right now, or leave an order that waits.",
+      "file": "ec8294602615214678b88368.mp3",
+      "ms": 6037
+    },
+    {
+      "lesson": "m3-l2",
+      "step": 1,
+      "kind": "say",
+      "text": "A market order buys or sells right now, at the current price.",
+      "raw": "A market order buys or sells right now, at the current price.",
+      "file": "3f90e49548076488ec652879.mp3",
+      "ms": 4249
+    },
+    {
+      "lesson": "m3-l2",
+      "step": 2,
+      "kind": "say",
+      "text": "A limit buy waits for a lower price than now. Here, it waits on the support.",
+      "raw": "A limit buy waits for a lower price than now. Here, it waits on the support.",
+      "file": "1a96e09323d41acf35bc5ab1.mp3",
+      "ms": 4493
+    },
+    {
+      "lesson": "m3-l2",
+      "step": 3,
+      "kind": "say",
+      "text": "If price comes down to it, the order is filled: the trade opens.",
+      "raw": "If price comes down to it, the order is filled: the trade opens.",
+      "file": "0987e93b9c27574c0d6a1a73.mp3",
+      "ms": 4481
+    },
+    {
+      "lesson": "m3-l2",
+      "step": 4,
+      "kind": "say",
+      "text": "If price never comes back, it is never filled. You might miss the move.",
+      "raw": "If price never comes back, it is never filled. You might miss the move.",
+      "file": "052f3f48b8dc786ae840182a.mp3",
+      "ms": 4296
+    },
+    {
+      "lesson": "m3-l2",
+      "step": 5,
+      "kind": "say",
+      "text": "A stop order is the opposite. It buys only once price climbs past a level.",
+      "raw": "A stop order is the opposite. It buys only once price climbs past a level.",
+      "file": "3e71a98e980cf596a9517cea.mp3",
+      "ms": 4934
+    },
+    {
+      "lesson": "m3-l2",
+      "step": 6,
+      "kind": "say",
+      "text": "Price broke out, and the order was filled on the way up.",
+      "raw": "Price broke out, and the order was filled on the way up.",
+      "file": "c72c92c68e38cdd2102ea42f.mp3",
+      "ms": 3053
+    },
+    {
+      "lesson": "m3-l2",
+      "step": 7,
+      "kind": "say",
+      "text": "Traders use it to join a breakout. Careful: a false breakout can fill it too.",
+      "raw": "Traders use it to join a breakout. Careful: a false breakout can fill it too.",
+      "file": "558ec906f6ff7d4a158b3e5a.mp3",
+      "ms": 4992
+    },
+    {
+      "lesson": "m3-l2",
+      "step": 8,
+      "kind": "say",
+      "text": "Your turn: your limit buy waits on the support. Tap the candle that fills it.",
+      "raw": "Your turn: your limit buy waits on the support. Tap the candle that fills it.",
+      "file": "d4351cd82c6af7c766911368.mp3",
+      "ms": 4632
+    },
+    {
+      "lesson": "m3-l2",
+      "step": 8,
+      "kind": "right",
+      "text": "Yes! A candle before it stopped just above your line, so this one is the first to reach it.",
+      "raw": "Yes! A candle before it stopped just above your line, so this one is the first to reach it.",
+      "file": "01e723a1438bb28dea3862fb.mp3",
+      "ms": 5433
+    },
+    {
+      "lesson": "m3-l2",
+      "step": 8,
+      "kind": "wrong",
+      "text": "Not quite. Some candles stop just above your line. Find the first one that touches it. Try again.",
+      "raw": "Not quite. Some candles stop just above your line. Find the first one that touches it. Try again.",
+      "file": "410a5483f3bfaec642f34823.mp3",
+      "ms": 6188
+    },
+    {
+      "lesson": "m3-l2",
+      "step": 9,
+      "kind": "say",
+      "text": "A market order trades now, a limit waits for a better price, a stop waits for a break. Next: what a trade costs.",
+      "raw": "A market order trades now, a limit waits for a better price, a stop waits for a break. Next: what a trade costs.",
+      "file": "0b7f036b291cd46c5d9e15b2.mp3",
+      "ms": 7593
+    },
+    {
+      "lesson": "m3-l3",
+      "step": 0,
+      "kind": "say",
+      "text": "Every trade costs a little. Today: where that cost hides.",
+      "raw": "Every trade costs a little. Today: where that cost hides.",
+      "file": "23b0794dbd3007b785a182d5.mp3",
+      "ms": 3843
+    },
+    {
+      "lesson": "m3-l3",
+      "step": 1,
+      "kind": "say",
+      "text": "The chart shows the price in the middle. You buy a bit above it, and sell a bit below it.",
+      "raw": "The chart shows the price in the middle. You buy a bit above it, and sell a bit below it.",
+      "file": "f1740abe06e0d849bbc1bcd1.mp3",
+      "ms": 4934
+    },
+    {
+      "lesson": "m3-l3",
+      "step": 2,
+      "kind": "say",
+      "text": "The gap between them is called the spread. I drew it bigger so you can see it.",
+      "raw": "The gap between them is called the spread. I drew it bigger so you can see it.",
+      "file": "411bb2a520141422699e1ff1.mp3",
+      "ms": 4238
+    },
+    {
+      "lesson": "m3-l3",
+      "step": 3,
+      "kind": "say",
+      "text": "If you bought and sold straight away, you would lose the spread. So every trade starts with a small loss.",
+      "raw": "If you bought and sold straight away, you would lose the spread. So every trade starts with a small loss.",
+      "file": "135fbb966de8efac162fb1e7.mp3",
+      "ms": 6362
+    },
+    {
+      "lesson": "m3-l3",
+      "step": 4,
+      "kind": "say",
+      "text": "Many apps also take a small fee when you open and when you close a trade. TradeMentor Practice does too.",
+      "raw": "Many apps also take a small fee when you open and when you close a trade. TradeMentor Practice does too.",
+      "file": "a051b240aacaedfaee78544f.mp3",
+      "ms": 6026
+    },
+    {
+      "lesson": "m3-l3",
+      "step": 5,
+      "kind": "say",
+      "text": "After you buy, price must first climb past this line. Below it, the costs eat your gain.",
+      "raw": "After you buy, price must first climb past this line. Below it, the costs eat your gain.",
+      "file": "97087c22e751a451977c7959.mp3",
+      "ms": 6606
+    },
+    {
+      "lesson": "m3-l3",
+      "step": 6,
+      "kind": "say",
+      "text": "Because I drew the spread bigger, this line is higher than in real life.",
+      "raw": "Because I drew the spread bigger, this line is higher than in real life.",
+      "file": "b2a5f1b3c63668d70b49c8a9.mp3",
+      "ms": 4481
+    },
+    {
+      "lesson": "m3-l3",
+      "step": 7,
+      "kind": "say",
+      "text": "Your turn: tap the first candle that closed above the line.",
+      "raw": "Your turn: tap the first candle that closed above the line.",
+      "file": "ce11127bfc07a17134a9c666.mp3",
+      "ms": 3669
+    },
+    {
+      "lesson": "m3-l3",
+      "step": 7,
+      "kind": "right",
+      "text": "Yes! From here on, the trade was making money.",
+      "raw": "Yes! From here on, the trade was making money.",
+      "file": "017365ad98d210f7f149f08a.mp3",
+      "ms": 3007
+    },
+    {
+      "lesson": "m3-l3",
+      "step": 7,
+      "kind": "wrong",
+      "text": "Not quite. After your buy, look for the first close above the line. Try again.",
+      "raw": "Not quite. After your buy, look for the first close above the line. Try again.",
+      "file": "d1b2727e1f1f8cd1179f1573.mp3",
+      "ms": 5085
+    },
+    {
+      "lesson": "m3-l3",
+      "step": 8,
+      "kind": "say",
+      "text": "Two prices, a gap called the spread, and often a fee. Every trade must first pay its costs. Next: how traders measure a move.",
+      "raw": "Two prices, a gap called the spread, and often a fee. Every trade must first pay its costs. Next: how traders measure a move.",
+      "file": "3e58e3f544f6f061dea33f5c.mp3",
+      "ms": 8731
+    },
+    {
+      "lesson": "m3-l4",
+      "step": 0,
+      "kind": "say",
+      "text": "Traders need a way to say how far price moved. Today: pips.",
+      "raw": "Traders need a way to say how far price moved. Today: pips.",
+      "file": "b5291596e18b9087edee9d27.mp3",
+      "ms": 4098
+    },
+    {
+      "lesson": "m3-l4",
+      "step": 1,
+      "kind": "say",
+      "text": "Remember this range? Price moved between this floor and this ceiling.",
+      "raw": "Remember this range? Price moved between this floor and this ceiling.",
+      "file": "3fb69e35a0f4607d519dae9d.mp3",
+      "ms": 4040
+    },
+    {
+      "lesson": "m3-l4",
+      "step": 2,
+      "kind": "say",
+      "text": "Look at a price: it has five decimals, like 1.31728.",
+      "raw": "Look at a price: it has five decimals, like 1.31728.",
+      "file": "c6a6ab27692351f4cbffd7ff.mp3",
+      "ms": 5677
+    },
+    {
+      "lesson": "m3-l4",
+      "step": 3,
+      "kind": "say",
+      "text": "A pip is one step in the fourth decimal. From 1.3172 to 1.3173 is one pip.",
+      "raw": "A pip is one step in the fourth decimal. From 1.3172 to 1.3173 is one pip.",
+      "file": "34fb5211ed0b1fbb61e84236.mp3",
+      "ms": 8371
+    },
+    {
+      "lesson": "m3-l4",
+      "step": 4,
+      "kind": "say",
+      "text": "A point is the smallest step a price can make. Here that is the fifth decimal, so ten points make one pip.",
+      "raw": "A point is the smallest step a price can make. Here that is the fifth decimal, so ten points make one pip.",
+      "file": "f71735e6b890f16f56d64c3c.mp3",
+      "ms": 6954
+    },
+    {
+      "lesson": "m3-l4",
+      "step": 5,
+      "kind": "say",
+      "text": "From this floor to this ceiling is about 92 pips.",
+      "raw": "From this floor to this ceiling is about 92 pips.",
+      "file": "7dc9ff3671b1b4fdcb4d4f6e.mp3",
+      "ms": 3228
+    },
+    {
+      "lesson": "m3-l4",
+      "step": 6,
+      "kind": "say",
+      "text": "In other markets, like stocks, the smallest step is different. Traders still call it a point.",
+      "raw": "In other markets, like stocks, the smallest step is different. Traders still call it a point.",
+      "file": "067e91f86dc6f6b10cfa38a2.mp3",
+      "ms": 5933
+    },
+    {
+      "lesson": "m3-l4",
+      "step": 7,
+      "kind": "say",
+      "text": "Your turn: in these candles, tap the one that moved the most pips, from its low to its high.",
+      "raw": "Your turn: in these candles, tap the one that moved the most pips, from its low to its high.",
+      "file": "67f0598c73696d0fdb787e3d.mp3",
+      "ms": 5875
+    },
+    {
+      "lesson": "m3-l4",
+      "step": 7,
+      "kind": "right",
+      "text": "Yes! That candle moved about 30 pips.",
+      "raw": "Yes! That candle moved about 30 pips.",
+      "file": "b8468336e761988b83251381.mp3",
+      "ms": 2612
+    },
+    {
+      "lesson": "m3-l4",
+      "step": 7,
+      "kind": "wrong",
+      "text": "Not quite. Look for the tallest candle, wick to wick. Try again.",
+      "raw": "Not quite. Look for the tallest candle, wick to wick. Try again.",
+      "file": "7a507b325485493d0a88f436.mp3",
+      "ms": 4342
+    },
+    {
+      "lesson": "m3-l4",
+      "step": 8,
+      "kind": "say",
+      "text": "In Practice, moves are shown in % instead. Percent works the same for every market.",
+      "raw": "In Practice, moves are shown in % instead. Percent works the same for every market.",
+      "file": "3e01fbbfaa864ddff02bfaf5.mp3",
+      "ms": 5259
+    },
+    {
+      "lesson": "m3-l4",
+      "step": 9,
+      "kind": "say",
+      "text": "Pips and points measure a move. That's Module 3 done: you know how a trade is placed!",
+      "raw": "Pips and points measure a move. That's Module 3 done: you know how a trade is placed!",
+      "file": "9cf02b013e990c4884becabc.mp3",
+      "ms": 5840
+    }
+  ]
+}
