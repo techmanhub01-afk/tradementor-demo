@@ -33,13 +33,13 @@
       "lesson": "m1-l1",
       "step": 2,
       "kind": "say",
-      "text": "The numbers on the right are the price of what is traded, like a currency or a share. Higher on the screen means a higher price.",
-      "raw": "The numbers on the right are the price of what is traded, like a currency or a share. Higher on the screen means a higher price.",
-      "file": "6a2a5e1b4c3d4d6b4e65f491.mp3",
-      "ms": 7535,
+      "text": "The numbers on the right are prices. Higher on the screen means a higher price.",
+      "raw": "The numbers on the right are prices. Higher on the screen means a higher price.",
+      "file": "abde68df2f7c637a8441db2b.mp3",
+      "ms": 4795,
       "pack": "m1-l1.mp3",
       "at": 13550,
-      "len": 7558
+      "len": 4795
     },
     {
       "lesson": "m1-l1",
@@ -50,7 +50,7 @@
       "file": "4dda5520b726b82d87e12801.mp3",
       "ms": 6861,
       "pack": "m1-l1.mp3",
-      "at": 22308,
+      "at": 19545,
       "len": 6757
     },
     {
@@ -62,7 +62,7 @@
       "file": "117892e762eea906faca17f2.mp3",
       "ms": 5921,
       "pack": "m1-l1.mp3",
-      "at": 30265,
+      "at": 27502,
       "len": 6014
     },
     {
@@ -74,7 +74,7 @@
       "file": "5528aa3b3fd0ee0f993f3e10.mp3",
       "ms": 4435,
       "pack": "m1-l1.mp3",
-      "at": 37479,
+      "at": 34716,
       "len": 4458
     },
     {
@@ -86,7 +86,7 @@
       "file": "12502c68919cca2988dd7d71.mp3",
       "ms": 4981,
       "pack": "m1-l1.mp3",
-      "at": 43137,
+      "at": 40374,
       "len": 4888
     },
     {
@@ -98,7 +98,7 @@
       "file": "ba35e404fcb02f303a8cda7d.mp3",
       "ms": 2891,
       "pack": "m1-l1.mp3",
-      "at": 49225,
+      "at": 46462,
       "len": 2786
     },
     {
@@ -110,7 +110,7 @@
       "file": "76759fb94c2ac2747ccde7eb.mp3",
       "ms": 2659,
       "pack": "m1-l1.mp3",
-      "at": 53211,
+      "at": 50448,
       "len": 2705
     },
     {
@@ -122,7 +122,7 @@
       "file": "27bff5cf0a666289d0092b73.mp3",
       "ms": 2810,
       "pack": "m1-l1.mp3",
-      "at": 57116,
+      "at": 54353,
       "len": 2844
     },
     {
@@ -134,7 +134,7 @@
       "file": "438004dc3030e0eaa6383ee5.mp3",
       "ms": 3866,
       "pack": "m1-l1.mp3",
-      "at": 61161,
+      "at": 58398,
       "len": 3889
     },
     {
@@ -146,7 +146,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -158,7 +158,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -170,7 +170,7 @@
       "file": "8eeb08332ceaffa41e3f78b6.mp3",
       "ms": 6861,
       "pack": "m1-l1.mp3",
-      "at": 72853,
+      "at": 70090,
       "len": 6954
     },
     {
@@ -434,7 +434,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -446,7 +446,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -686,7 +686,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -698,7 +698,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -1022,7 +1022,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -1034,7 +1034,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -1358,7 +1358,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -1370,7 +1370,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -1706,7 +1706,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -1718,7 +1718,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -2054,7 +2054,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -2066,7 +2066,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -2342,7 +2342,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -2354,7 +2354,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -2762,7 +2762,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -2774,7 +2774,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -3230,7 +3230,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -3242,7 +3242,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -3542,7 +3542,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -3554,7 +3554,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -3633,37 +3633,37 @@
       "lesson": "m3-l4",
       "step": 3,
       "kind": "say",
-      "text": "Look at a price: it has five decimals, like 1.31824.",
-      "raw": "Look at a price: it has five decimals, like 1.31824.",
-      "file": "cc0438a3ec886f63e362b4eb.mp3",
-      "ms": 5503,
+      "text": "Look at a price: it has five digits after the dot, like 1.31824.",
+      "raw": "Look at a price: it has five digits after the dot, like 1.31824.",
+      "file": "6bd53f772086ba8a0b5dbea4.mp3",
+      "ms": 6153,
       "pack": "m3-l4.mp3",
       "at": 26589,
-      "len": 5271
+      "len": 6153
     },
     {
       "lesson": "m3-l4",
       "step": 4,
       "kind": "say",
-      "text": "A pip is one step in the fourth decimal. From 1.3182 to 1.3183 is one pip.",
-      "raw": "A pip is one step in the fourth decimal. From 1.3182 to 1.3183 is one pip.",
-      "file": "eb98293e33e89006b64fb848.mp3",
-      "ms": 7755,
+      "text": "A pip is one step in the fourth digit after the dot. From 1.3182 to 1.3183 is one pip.",
+      "raw": "A pip is one step in the fourth digit after the dot. From 1.3182 to 1.3183 is one pip.",
+      "file": "06360683496f815cc83ce798.mp3",
+      "ms": 8905,
       "pack": "m3-l4.mp3",
-      "at": 33060,
-      "len": 7546
+      "at": 33942,
+      "len": 8905
     },
     {
       "lesson": "m3-l4",
       "step": 5,
       "kind": "say",
-      "text": "A point is the smallest step a price can make. Here that is the fifth decimal, so ten points make one pip.",
-      "raw": "A point is the smallest step a price can make. Here that is the fifth decimal, so ten points make one pip.",
-      "file": "f71735e6b890f16f56d64c3c.mp3",
-      "ms": 7140,
+      "text": "A point is the smallest step a price can make. Here that is the fifth digit after the dot, so ten points make one pip.",
+      "raw": "A point is the smallest step a price can make. Here that is the fifth digit after the dot, so ten points make one pip.",
+      "file": "9645ac5c8ce77a65055e84a3.mp3",
+      "ms": 8336,
       "pack": "m3-l4.mp3",
-      "at": 41806,
-      "len": 6943
+      "at": 44047,
+      "len": 8336
     },
     {
       "lesson": "m3-l4",
@@ -3674,7 +3674,7 @@
       "file": "75b5ad5450234016813b6cf7.mp3",
       "ms": 4969,
       "pack": "m3-l4.mp3",
-      "at": 49949,
+      "at": 53583,
       "len": 4969
     },
     {
@@ -3686,7 +3686,7 @@
       "file": "121e2c7153ebd82f85b6951e.mp3",
       "ms": 4238,
       "pack": "m3-l4.mp3",
-      "at": 56118,
+      "at": 59752,
       "len": 4238
     },
     {
@@ -3696,9 +3696,9 @@
       "text": "Not quite. It is about 68 pips, many candles tall.",
       "raw": "Not quite. It is about 68 pips, many candles tall.",
       "file": "b899a2c528841750a2313be8.mp3",
-      "ms": 4110,
+      "ms": 4214,
       "pack": "m3-l4.mp3",
-      "at": 61556,
+      "at": 65189,
       "len": 4110
     },
     {
@@ -3710,7 +3710,7 @@
       "file": "9ca9e7663e955c19bb713224.mp3",
       "ms": 3599,
       "pack": "m3-l4.mp3",
-      "at": 66865,
+      "at": 70499,
       "len": 3599
     },
     {
@@ -3722,7 +3722,7 @@
       "file": "b899a2c528841750a2313be8.mp3",
       "ms": 4214,
       "pack": "m3-l4.mp3",
-      "at": 61556,
+      "at": 65189,
       "len": 4110
     },
     {
@@ -3734,20 +3734,20 @@
       "file": "bc33eef6e8e43977bc41d971.mp3",
       "ms": 4505,
       "pack": "m3-l4.mp3",
-      "at": 71665,
+      "at": 75299,
       "len": 4505
     },
     {
       "lesson": "m3-l4",
       "step": 9,
       "kind": "say",
-      "text": "In other markets, like stocks, the smallest step is different. Traders still call it a point.",
-      "raw": "In other markets, like stocks, the smallest step is different. Traders still call it a point.",
-      "file": "067e91f86dc6f6b10cfa38a2.mp3",
-      "ms": 6223,
+      "text": "In other markets, the smallest step is different. Traders still call it a point.",
+      "raw": "In other markets, the smallest step is different. Traders still call it a point.",
+      "file": "c7d1792e8795ae142c325fb7.mp3",
+      "ms": 5155,
       "pack": "m3-l4.mp3",
-      "at": 77369,
-      "len": 6165
+      "at": 81003,
+      "len": 5155
     },
     {
       "lesson": "m3-l4",
@@ -3758,7 +3758,7 @@
       "file": "67f0598c73696d0fdb787e3d.mp3",
       "ms": 5805,
       "pack": "m3-l4.mp3",
-      "at": 84734,
+      "at": 87358,
       "len": 5956
     },
     {
@@ -3770,7 +3770,7 @@
       "file": "b8468336e761988b83251381.mp3",
       "ms": 2659,
       "pack": "m3-l4.mp3",
-      "at": 91890,
+      "at": 94514,
       "len": 2647
     },
     {
@@ -3782,7 +3782,7 @@
       "file": "7a507b325485493d0a88f436.mp3",
       "ms": 4307,
       "pack": "m3-l4.mp3",
-      "at": 95737,
+      "at": 98361,
       "len": 4226
     },
     {
@@ -3794,7 +3794,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -3806,7 +3806,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -3818,7 +3818,7 @@
       "file": "3e01fbbfaa864ddff02bfaf5.mp3",
       "ms": 5271,
       "pack": "m3-l4.mp3",
-      "at": 101163,
+      "at": 103787,
       "len": 5329
     },
     {
@@ -3830,7 +3830,7 @@
       "file": "9cf02b013e990c4884becabc.mp3",
       "ms": 5782,
       "pack": "m3-l4.mp3",
-      "at": 107692,
+      "at": 110316,
       "len": 5851
     },
     {
@@ -4202,7 +4202,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -4214,7 +4214,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -4418,7 +4418,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -4430,7 +4430,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -4658,7 +4658,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -4670,7 +4670,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -4737,13 +4737,13 @@
       "lesson": "m4-l4",
       "step": 2,
       "kind": "say",
-      "text": "Most traders risk 1 to 2% of their money on one trade. Say your account holds 1,000 dollars: 1% is 10 dollars.",
-      "raw": "Most traders risk 1 to 2% of their money on one trade. Say your account holds 1,000 dollars: 1% is 10 dollars.",
-      "file": "468eb076d6b981767f6fbd38.mp3",
-      "ms": 8324,
+      "text": "Most traders risk 1 to 2% of their money on one trade. Say you trade with 1,000 dollars: 1% is 10 dollars.",
+      "raw": "Most traders risk 1 to 2% of their money on one trade. Say you trade with 1,000 dollars: 1% is 10 dollars.",
+      "file": "a565bf95bad2a8de084f64f0.mp3",
+      "ms": 8139,
       "pack": "m4-l4.mp3",
       "at": 23937,
-      "len": 8499
+      "len": 8139
     },
     {
       "lesson": "m4-l4",
@@ -4754,7 +4754,7 @@
       "file": "04924ef76cdfbdfb4774d4df.mp3",
       "ms": 4563,
       "pack": "m4-l4.mp3",
-      "at": 33636,
+      "at": 33276,
       "len": 4458
     },
     {
@@ -4766,7 +4766,7 @@
       "file": "6abfc880e6509f20f6937c37.mp3",
       "ms": 6072,
       "pack": "m4-l4.mp3",
-      "at": 39294,
+      "at": 38934,
       "len": 6002
     },
     {
@@ -4778,7 +4778,7 @@
       "file": "1398687d220a7c032e16eef2.mp3",
       "ms": 7454,
       "pack": "m4-l4.mp3",
-      "at": 46497,
+      "at": 46137,
       "len": 7570
     },
     {
@@ -4790,7 +4790,7 @@
       "file": "ddf26e0c6390100e8d4eb872.mp3",
       "ms": 5747,
       "pack": "m4-l4.mp3",
-      "at": 55266,
+      "at": 54906,
       "len": 5898
     },
     {
@@ -4802,7 +4802,7 @@
       "file": "8d58d7fbe7a88dc1965b0543.mp3",
       "ms": 8777,
       "pack": "m4-l4.mp3",
-      "at": 62364,
+      "at": 62004,
       "len": 8777
     },
     {
@@ -4814,7 +4814,7 @@
       "file": "5745258c3eb09890795ba50e.mp3",
       "ms": 7047,
       "pack": "m4-l4.mp3",
-      "at": 72341,
+      "at": 71981,
       "len": 7047
     },
     {
@@ -4824,9 +4824,9 @@
       "text": "Not quite. 10 ÷ 0.4% ≈ 2,500: a farther stop, a smaller trade.",
       "raw": "Not quite. 10 ÷ 0.4% ≈ 2,500: a farther stop, a smaller trade.",
       "file": "09c9224403cf4ba79ba8f1bf.mp3",
-      "ms": 8243,
+      "ms": 8046,
       "pack": "m4-l4.mp3",
-      "at": 80588,
+      "at": 80229,
       "len": 8243
     },
     {
@@ -4838,7 +4838,7 @@
       "file": "5152729d42e8a3e4ae2f92f4.mp3",
       "ms": 7825,
       "pack": "m4-l4.mp3",
-      "at": 90032,
+      "at": 89672,
       "len": 7825
     },
     {
@@ -4850,7 +4850,7 @@
       "file": "09c9224403cf4ba79ba8f1bf.mp3",
       "ms": 8046,
       "pack": "m4-l4.mp3",
-      "at": 80588,
+      "at": 80229,
       "len": 8243
     },
     {
@@ -4862,7 +4862,7 @@
       "file": "8e4bddda903a5d6601a1ddd6.mp3",
       "ms": 6084,
       "pack": "m4-l4.mp3",
-      "at": 99057,
+      "at": 98697,
       "len": 6188
     },
     {
@@ -4874,7 +4874,7 @@
       "file": "edac471c0d90a5e3e1898ea9.mp3",
       "ms": 5573,
       "pack": "m4-l4.mp3",
-      "at": 106445,
+      "at": 106085,
       "len": 5492
     },
     {
@@ -4886,7 +4886,7 @@
       "file": "39be52274415393a171062ff.mp3",
       "ms": 3332,
       "pack": "m4-l4.mp3",
-      "at": 113136,
+      "at": 112776,
       "len": 3309
     },
     {
@@ -4898,7 +4898,7 @@
       "file": "2061697c355a72904f5b828e.mp3",
       "ms": 3843,
       "pack": "m4-l4.mp3",
-      "at": 117645,
+      "at": 117285,
       "len": 4052
     },
     {
@@ -4910,7 +4910,7 @@
       "file": "2706b3a88fc0c253e44cc201.mp3",
       "ms": 4865,
       "pack": "m4-l4.mp3",
-      "at": 122897,
+      "at": 122537,
       "len": 4783
     },
     {
@@ -4922,7 +4922,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -4934,7 +4934,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -4946,7 +4946,7 @@
       "file": "30d7c45cf982b614f594f856.mp3",
       "ms": 7152,
       "pack": "m4-l4.mp3",
-      "at": 128880,
+      "at": 128520,
       "len": 7070
     },
     {
@@ -5001,13 +5001,13 @@
       "lesson": "m4-l5",
       "step": 2,
       "kind": "say",
-      "text": "With leverage of 1 to 30, your 1,000 dollars can open a trade of 30,000.",
-      "raw": "With leverage of 1 to 30, your 1,000 dollars can open a trade of 30,000.",
-      "file": "4f2cf45ae920bb6d012a1102.mp3",
-      "ms": 6641,
+      "text": "Leverage of 1 to 30: you put 1, you control 30. Your 1,000 dollars open a trade of 30,000.",
+      "raw": "Leverage of 1 to 30: you put 1, you control 30. Your 1,000 dollars open a trade of 30,000.",
+      "file": "f9f43f0f5aee3c0091f1d29d.mp3",
+      "ms": 7988,
       "pack": "m4-l5.mp3",
       "at": 25029,
-      "len": 6455
+      "len": 7988
     },
     {
       "lesson": "m4-l5",
@@ -5018,7 +5018,7 @@
       "file": "43ade02c08e8b9b0182d5ebc.mp3",
       "ms": 5457,
       "pack": "m4-l5.mp3",
-      "at": 32684,
+      "at": 34216,
       "len": 5805
     },
     {
@@ -5030,7 +5030,7 @@
       "file": "28ab1172d336e86553a50603.mp3",
       "ms": 6490,
       "pack": "m4-l5.mp3",
-      "at": 39689,
+      "at": 41221,
       "len": 6467
     },
     {
@@ -5042,7 +5042,7 @@
       "file": "97e672cfdb212995f1b29b7a.mp3",
       "ms": 4180,
       "pack": "m4-l5.mp3",
-      "at": 47356,
+      "at": 48888,
       "len": 4122
     },
     {
@@ -5054,7 +5054,7 @@
       "file": "7fa85ff9f0d58f4322770235.mp3",
       "ms": 3808,
       "pack": "m4-l5.mp3",
-      "at": 52677,
+      "at": 54210,
       "len": 3669
     },
     {
@@ -5066,7 +5066,7 @@
       "file": "dac8a9174f3a8567ff9e934b.mp3",
       "ms": 4865,
       "pack": "m4-l5.mp3",
-      "at": 57546,
+      "at": 59078,
       "len": 4865
     },
     {
@@ -5078,7 +5078,7 @@
       "file": "f1460b48393ceb6be5fe6d84.mp3",
       "ms": 4029,
       "pack": "m4-l5.mp3",
-      "at": 63611,
+      "at": 65143,
       "len": 4516
     },
     {
@@ -5090,7 +5090,7 @@
       "file": "ed82b465a3e49de088b0a7a6.mp3",
       "ms": 2659,
       "pack": "m4-l5.mp3",
-      "at": 69327,
+      "at": 70859,
       "len": 2670
     },
     {
@@ -5102,7 +5102,7 @@
       "file": "433a7f8f6142f8dba4b5b700.mp3",
       "ms": 8870,
       "pack": "m4-l5.mp3",
-      "at": 73197,
+      "at": 74730,
       "len": 9323
     },
     {
@@ -5114,7 +5114,7 @@
       "file": "656bc2052c6abab74e94ddaf.mp3",
       "ms": 5248,
       "pack": "m4-l5.mp3",
-      "at": 83720,
+      "at": 85252,
       "len": 5178
     },
     {
@@ -5126,7 +5126,7 @@
       "file": "332e962b978992b7939cd746.mp3",
       "ms": 4783,
       "pack": "m4-l5.mp3",
-      "at": 90098,
+      "at": 91630,
       "len": 4853
     },
     {
@@ -5138,7 +5138,7 @@
       "file": "24d78955dca76ff26d08417f.mp3",
       "ms": 5062,
       "pack": "m4-l5.mp3",
-      "at": 96151,
+      "at": 97683,
       "len": 5074
     },
     {
@@ -5150,7 +5150,7 @@
       "file": "5e11d060f93e0ef568252577.mp3",
       "ms": 5700,
       "pack": "m4-l5.mp3",
-      "at": 102424,
+      "at": 103957,
       "len": 5979
     },
     {
@@ -5162,7 +5162,7 @@
       "file": "e2338221513b666cfa29f14a.mp3",
       "ms": 5259,
       "pack": "m4-l5.mp3",
-      "at": 109604,
+      "at": 111136,
       "len": 5341
     },
     {
@@ -5174,7 +5174,7 @@
       "file": "33f55bb3454dc9ade24b25bc.mp3",
       "ms": 3936,
       "pack": "m4-l5.mp3",
-      "at": 116144,
+      "at": 117677,
       "len": 3924
     },
     {
@@ -5186,7 +5186,7 @@
       "file": "f3062c424c7799fba4f4078a.mp3",
       "ms": 4551,
       "pack": "m4-l5.mp3",
-      "at": 121268,
+      "at": 122801,
       "len": 4447
     },
     {
@@ -5198,7 +5198,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -5210,7 +5210,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -5222,7 +5222,7 @@
       "file": "4f56e4147b3e54163c04a448.mp3",
       "ms": 6745,
       "pack": "m4-l5.mp3",
-      "at": 126915,
+      "at": 128448,
       "len": 6757
     },
     {
@@ -5630,7 +5630,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -5642,7 +5642,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -5690,7 +5690,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -5702,7 +5702,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -6074,7 +6074,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -6086,7 +6086,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -6434,7 +6434,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -6446,7 +6446,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -6494,7 +6494,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -6506,7 +6506,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -6554,7 +6554,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -6566,7 +6566,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -6693,13 +6693,13 @@
       "lesson": "m5-l4",
       "step": 1,
       "kind": "choice1",
-      "text": "Not quite. A point is a step in the fifth decimal: ten points make one pip.",
-      "raw": "Not quite. A point is a step in the fifth decimal: ten points make one pip.",
-      "file": "59a0c383fcec36fe43fc54b6.mp3",
-      "ms": 4807,
+      "text": "Not quite. A point is a step in the fifth digit after the dot: ten points make one pip.",
+      "raw": "Not quite. A point is a step in the fifth digit after the dot: ten points make one pip.",
+      "file": "d1c13fd00b1cb9c7cd2d0a9e.mp3",
+      "ms": 5573,
       "pack": "m5-l4.mp3",
       "at": 16375,
-      "len": 4899
+      "len": 5573
     },
     {
       "lesson": "m5-l4",
@@ -6710,7 +6710,7 @@
       "file": "6c0174a1b87366498a1efcfc.mp3",
       "ms": 2635,
       "pack": "m5-l4.mp3",
-      "at": 22475,
+      "at": 23148,
       "len": 2635
     },
     {
@@ -6722,7 +6722,7 @@
       "file": "ff091a5d6d00c8e956f0888e.mp3",
       "ms": 6478,
       "pack": "m5-l4.mp3",
-      "at": 26310,
+      "at": 26983,
       "len": 6618
     },
     {
@@ -6734,7 +6734,7 @@
       "file": "39dc0653e1d9164306217dcb.mp3",
       "ms": 4667,
       "pack": "m5-l4.mp3",
-      "at": 34128,
+      "at": 34801,
       "len": 4714
     },
     {
@@ -6746,7 +6746,7 @@
       "file": "b93c35a9a2cc091b62d663d2.mp3",
       "ms": 2705,
       "pack": "m5-l4.mp3",
-      "at": 40041,
+      "at": 40715,
       "len": 2380
     },
     {
@@ -6758,7 +6758,7 @@
       "file": "82cd302f9ca00e01d959cb24.mp3",
       "ms": 2601,
       "pack": "m5-l4.mp3",
-      "at": 43621,
+      "at": 44295,
       "len": 2891
     },
     {
@@ -6770,7 +6770,7 @@
       "file": "576052c6027e621ff8555195.mp3",
       "ms": 3762,
       "pack": "m5-l4.mp3",
-      "at": 47712,
+      "at": 48386,
       "len": 3715
     },
     {
@@ -6782,7 +6782,7 @@
       "file": "925e1d1533dc765de322e404.mp3",
       "ms": 4656,
       "pack": "m5-l4.mp3",
-      "at": 52627,
+      "at": 53301,
       "len": 4540
     },
     {
@@ -6794,7 +6794,7 @@
       "file": "b0be3309af6d76dc47e439fb.mp3",
       "ms": 4551,
       "pack": "m5-l4.mp3",
-      "at": 58367,
+      "at": 59040,
       "len": 4748
     },
     {
@@ -6806,7 +6806,7 @@
       "file": "820881fa4ebc65e5120bfddb.mp3",
       "ms": 3541,
       "pack": "m5-l4.mp3",
-      "at": 64315,
+      "at": 64989,
       "len": 3541
     },
     {
@@ -6818,7 +6818,7 @@
       "file": "078aa8cdcd61f3c855e5e9d8.mp3",
       "ms": 1892,
       "pack": "m5-l4.mp3",
-      "at": 69057,
+      "at": 69730,
       "len": 1927
     },
     {
@@ -6830,7 +6830,7 @@
       "file": "d9d2a81004a8255e6a959b1d.mp3",
       "ms": 6339,
       "pack": "m5-l4.mp3",
-      "at": 72184,
+      "at": 72857,
       "len": 6455
     },
     {
@@ -6842,7 +6842,7 @@
       "file": "5b7b4fa17440826ba9c6d720.mp3",
       "ms": 6223,
       "pack": "m5-l4.mp3",
-      "at": 79839,
+      "at": 80512,
       "len": 6165
     },
     {
@@ -6854,7 +6854,7 @@
       "file": "26520512b056b33047281237.mp3",
       "ms": 3866,
       "pack": "m5-l4.mp3",
-      "at": 87204,
+      "at": 87877,
       "len": 3796
     },
     {
@@ -6866,7 +6866,7 @@
       "file": "eeeb7c6214981db27d64a941.mp3",
       "ms": 2438,
       "pack": "m5-l4.mp3",
-      "at": 92200,
+      "at": 92874,
       "len": 2426
     },
     {
@@ -6878,7 +6878,7 @@
       "file": "2376c37f8e05b96f79e482d1.mp3",
       "ms": 3785,
       "pack": "m5-l4.mp3",
-      "at": 95827,
+      "at": 96500,
       "len": 3855
     },
     {
@@ -6890,7 +6890,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -6902,7 +6902,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -6914,7 +6914,7 @@
       "file": "7fa9634e5e4ef405e86dbf0e.mp3",
       "ms": 2450,
       "pack": "m5-l4.mp3",
-      "at": 100881,
+      "at": 101555,
       "len": 2392
     },
     {
@@ -6926,7 +6926,7 @@
       "file": "5c5c8a2355e5e3f6273dbdcf.mp3",
       "ms": 2426,
       "pack": "m5-l4.mp3",
-      "at": 104473,
+      "at": 105146,
       "len": 2589
     },
     {
@@ -6938,7 +6938,7 @@
       "file": "ef5b965b1481a321183c87b4.mp3",
       "ms": 3030,
       "pack": "m5-l4.mp3",
-      "at": 108262,
+      "at": 108935,
       "len": 3111
     },
     {
@@ -6950,7 +6950,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -6962,7 +6962,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -6974,7 +6974,7 @@
       "file": "cddc5392a3e81a1837cb6b5b.mp3",
       "ms": 1602,
       "pack": "m5-l4.mp3",
-      "at": 112573,
+      "at": 113247,
       "len": 1591
     },
     {
@@ -6986,7 +6986,7 @@
       "file": "59a2a21dd017b233cd6c6716.mp3",
       "ms": 5422,
       "pack": "m5-l4.mp3",
-      "at": 115364,
+      "at": 116037,
       "len": 5422
     },
     {
@@ -6998,7 +6998,7 @@
       "file": "3e73a9abec076de58b34c1b9.mp3",
       "ms": 3727,
       "pack": "m5-l4.mp3",
-      "at": 121986,
+      "at": 122659,
       "len": 3669
     },
     {
@@ -7010,7 +7010,7 @@
       "file": "701aea212feef811213bbce8.mp3",
       "ms": 4760,
       "pack": "m5-l4.mp3",
-      "at": 126855,
+      "at": 127528,
       "len": 4807
     },
     {
@@ -7113,13 +7113,13 @@
       "lesson": "m6-l1",
       "step": 6,
       "kind": "say",
-      "text": "A line worked out from past prices is called an indicator. This one is a moving average.",
-      "raw": "A line worked out from past prices is called an indicator. This one is a moving average.",
-      "file": "24dae93ef0e7d09083c3134d.mp3",
-      "ms": 5735,
+      "text": "A line worked out from past prices is called an indicator. This one is a moving average, next lesson.",
+      "raw": "A line worked out from past prices is called an indicator. This one is a moving average, next lesson.",
+      "file": "b6476080b5229217f3887df9.mp3",
+      "ms": 6676,
       "pack": "m6-l1.mp3",
       "at": 46686,
-      "len": 5666
+      "len": 6676
     },
     {
       "lesson": "m6-l1",
@@ -7130,7 +7130,7 @@
       "file": "9b4de5cd237646d55f5ebff4.mp3",
       "ms": 4737,
       "pack": "m6-l1.mp3",
-      "at": 53552,
+      "at": 54562,
       "len": 4644
     },
     {
@@ -7142,7 +7142,7 @@
       "file": "35ec10cbb94797c4200534fb.mp3",
       "ms": 2682,
       "pack": "m6-l1.mp3",
-      "at": 59396,
+      "at": 60406,
       "len": 2717
     },
     {
@@ -7154,7 +7154,7 @@
       "file": "f9e55688cc37e7ff362b8fa2.mp3",
       "ms": 2728,
       "pack": "m6-l1.mp3",
-      "at": 63313,
+      "at": 64323,
       "len": 2728
     },
     {
@@ -7166,7 +7166,7 @@
       "file": "02afa29a9ab7fc12e945bba8.mp3",
       "ms": 5329,
       "pack": "m6-l1.mp3",
-      "at": 67241,
+      "at": 68251,
       "len": 5271
     },
     {
@@ -7178,7 +7178,7 @@
       "file": "ae49678e9eee38688a5d01ad.mp3",
       "ms": 4667,
       "pack": "m6-l1.mp3",
-      "at": 73712,
+      "at": 74722,
       "len": 4667
     },
     {
@@ -7190,7 +7190,7 @@
       "file": "22127c3f089af482aefe06ea.mp3",
       "ms": 4992,
       "pack": "m6-l1.mp3",
-      "at": 79579,
+      "at": 80589,
       "len": 5016
     },
     {
@@ -7202,7 +7202,7 @@
       "file": "66d527146531278b27f0cb2f.mp3",
       "ms": 1927,
       "pack": "m6-l1.mp3",
-      "at": 85795,
+      "at": 86805,
       "len": 1892
     },
     {
@@ -7214,7 +7214,7 @@
       "file": "b75fedededd1991de1343205.mp3",
       "ms": 5352,
       "pack": "m6-l1.mp3",
-      "at": 88887,
+      "at": 89897,
       "len": 5283
     },
     {
@@ -7226,7 +7226,7 @@
       "file": "a5136ff8e8b8b3141b06f172.mp3",
       "ms": 5596,
       "pack": "m6-l1.mp3",
-      "at": 95370,
+      "at": 96380,
       "len": 5700
     },
     {
@@ -7238,7 +7238,7 @@
       "file": "a78147b26af2e08d86283f42.mp3",
       "ms": 3065,
       "pack": "m6-l1.mp3",
-      "at": 102270,
+      "at": 103280,
       "len": 3042
     },
     {
@@ -7250,7 +7250,7 @@
       "file": "9ad74debdec03da7b6df2bb1.mp3",
       "ms": 2322,
       "pack": "m6-l1.mp3",
-      "at": 106512,
+      "at": 107522,
       "len": 2450
     },
     {
@@ -7262,7 +7262,7 @@
       "file": "11642022966127b5402ac41a.mp3",
       "ms": 4690,
       "pack": "m6-l1.mp3",
-      "at": 110162,
+      "at": 111172,
       "len": 4540
     },
     {
@@ -7274,7 +7274,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -7286,7 +7286,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -7298,7 +7298,7 @@
       "file": "6bd05ee10d9be4e58f4b55ea.mp3",
       "ms": 3100,
       "pack": "m6-l1.mp3",
-      "at": 115901,
+      "at": 116911,
       "len": 3030
     },
     {
@@ -7310,7 +7310,7 @@
       "file": "715cec70e3920d5de1727e18.mp3",
       "ms": 6687,
       "pack": "m6-l1.mp3",
-      "at": 120132,
+      "at": 121142,
       "len": 6653
     },
     {
@@ -7562,7 +7562,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -7574,7 +7574,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -7862,7 +7862,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -7874,7 +7874,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -8126,7 +8126,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -8138,7 +8138,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -8534,7 +8534,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -8546,7 +8546,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -8894,7 +8894,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -8906,7 +8906,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
@@ -9218,7 +9218,7 @@
       "file": "30b1842f97aad71462e2c907.mp3",
       "ms": 2229,
       "pack": "m1-l1.mp3",
-      "at": 66250,
+      "at": 63487,
       "len": 2183
     },
     {
@@ -9230,7 +9230,7 @@
       "file": "9d5ac69bb5f96a693e46d378.mp3",
       "ms": 1962,
       "pack": "m1-l1.mp3",
-      "at": 69633,
+      "at": 66870,
       "len": 2020
     },
     {
