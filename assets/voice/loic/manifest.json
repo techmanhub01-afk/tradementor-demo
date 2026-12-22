@@ -12777,13 +12777,13 @@
       "lesson": "intro-m1",
       "step": 6,
       "kind": "say",
-      "text": "Let's start with lesson 1.1!",
-      "raw": "Let's start with lesson 1.1!",
-      "file": "73649b90afdd88f1d1d8c369.mp3",
-      "ms": 2496,
+      "text": "Ready? Let's go!",
+      "raw": "Ready? Let's go!",
+      "file": "c68f8d6fb6d86e28cd91d49d.mp3",
+      "ms": 1335,
       "pack": "intro-m1.mp3",
       "at": 23365,
-      "len": 2496
+      "len": 1335
     }
   ],
   "packs": "voice/packs: one file per lesson, for the web"
