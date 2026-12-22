@@ -12636,7 +12636,7 @@
       "text": "Not quite. Lower highs and lower lows make a downtrend.",
       "raw": "Not quite. Lower highs and lower lows make a downtrend.",
       "file": "1b92a2ab105e17f25c4dd20a.mp3",
-      "ms": 3913,
+      "ms": 3831,
       "pack": "review.mp3",
       "at": 346786,
       "len": 3913
@@ -12700,6 +12700,90 @@
       "pack": "review.mp3",
       "at": 370719,
       "len": 4377
+    },
+    {
+      "lesson": "intro-m1",
+      "step": 0,
+      "kind": "say",
+      "text": "Hi! Before we start, let me show you what this module will teach you.",
+      "raw": "Hi {name}! Before we start, let me show you what this module will teach you.",
+      "file": "f3257d07ed073a081d102f16.mp3",
+      "ms": 4214,
+      "pack": "intro-m1.mp3",
+      "at": 1200,
+      "len": 4214
+    },
+    {
+      "lesson": "intro-m1",
+      "step": 1,
+      "kind": "say",
+      "text": "Lesson one: what a chart tells you. How the price moves, and who pushes it.",
+      "raw": "Lesson one: what a chart tells you. How the price moves, and who pushes it.",
+      "file": "85e47c426a4f790e8ca5c9f6.mp3",
+      "ms": 4992,
+      "pack": "intro-m1.mp3",
+      "at": 6614,
+      "len": 4992
+    },
+    {
+      "lesson": "intro-m1",
+      "step": 2,
+      "kind": "say",
+      "text": "Lesson two: what's inside one candle.",
+      "raw": "Lesson two: what's inside one candle.",
+      "file": "854d53d34fe8d7694881797a.mp3",
+      "ms": 2844,
+      "pack": "intro-m1.mp3",
+      "at": 12807,
+      "len": 2844
+    },
+    {
+      "lesson": "intro-m1",
+      "step": 3,
+      "kind": "say",
+      "text": "Lesson three: timeframes. The same price, seen up close or from far away.",
+      "raw": "Lesson three: timeframes. The same price, seen up close or from far away.",
+      "file": "b35476769cc74d69328ec6f6.mp3",
+      "ms": 4946,
+      "pack": "intro-m1.mp3",
+      "at": 16851,
+      "len": 4946
+    },
+    {
+      "lesson": "intro-m1",
+      "step": 4,
+      "kind": "say",
+      "text": "Lesson four: trends. Up, down, or sideways.",
+      "raw": "Lesson four: trends. Up, down, or sideways.",
+      "file": "9e28436c09f090c094a71200.mp3",
+      "ms": 3518,
+      "pack": "intro-m1.mp3",
+      "at": 22997,
+      "len": 3518
+    },
+    {
+      "lesson": "intro-m1",
+      "step": 5,
+      "kind": "say",
+      "text": "At the end, you'll look at any chart and say who is winning, buyers or sellers, and which way the price is going.",
+      "raw": "At the end, you'll look at any chart and say who is winning, buyers or sellers, and which way the price is going.",
+      "file": "e3c0e4625316b6bb6aabb1b0.mp3",
+      "ms": 6513,
+      "pack": "intro-m1.mp3",
+      "at": 27715,
+      "len": 6513
+    },
+    {
+      "lesson": "intro-m1",
+      "step": 6,
+      "kind": "say",
+      "text": "A short quiz will show what you've learned. Let's start!",
+      "raw": "A short quiz will show what you've learned. Let's start!",
+      "file": "5eeffd3bc33fb9573c9b8107.mp3",
+      "ms": 3367,
+      "pack": "intro-m1.mp3",
+      "at": 35428,
+      "len": 3367
     }
   ],
   "packs": "voice/packs: one file per lesson, for the web"
