@@ -107,6 +107,8 @@
       var watch = setInterval(look, 300), said = el.querySelector('small');
       var slow = setTimeout(function () { said.textContent = 'The first time takes a little longer.'; }, 6000);
       var late = setTimeout(function () { said.textContent = 'Still loading. Your connection may be slow.'; }, 25000);
+      // Two fingers zoom the chart, never the whole page (iPhone).
+      document.addEventListener('gesturestart', function (e) { e.preventDefault(); });
       var gone = false;
       window.appReady = function () {
         if (gone) return;
