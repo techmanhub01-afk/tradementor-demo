@@ -32,7 +32,10 @@
     screen, and it is up to the app to keep its own content out of the way,
     which is what `SafeArea` is for.
   -->
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+  <!-- The right size from the first moment: without this a phone lays the
+       page out for a computer, and jumps when the app starts. The same words
+       as Flutter puts there itself. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
@@ -47,47 +50,84 @@
   <meta name="theme-color" content="#040609">
   <link rel="preload" href="main.dart.js" as="script">
   <style>
-    /* The first picture, before the app is there: Practice with its
-       buttons in place (lib/practice: PracticeOpening shows the same). */
+    /* Loic and a bar while the app gets ready behind them. They go when the
+       app says that it answers a finger (lib/services/app_ready.dart). */
     html, body { margin: 0; height: 100%; background: #040609; }
-    #opening { position: fixed; inset: 0; z-index: 9; display: none;
-      flex-direction: column; background: #040609; pointer-events: none;
-      padding-top: env(safe-area-inset-top); }
-    #opening.on { display: flex; }
-    #opening i { display: block; border-radius: 99px; background: #0f131b; }
-    #opening .top { display: flex; align-items: center; height: 56px; padding: 0 12px; gap: 12px; }
-    #opening .top i:first-child { width: 46px; height: 42px; border-radius: 14px; background: #1d5fd0; }
-    #opening .top i:nth-child(2) { width: 96px; height: 14px; }
-    #opening .top i:nth-child(3) { width: 156px; height: 36px; margin: 0 40px 0 auto; }
-    #opening .chart { flex: 1; background: #0b1220 repeating-linear-gradient(#0b1220 0 89px, #151c2a 89px 90px); }
-    #opening .dock { display: flex; gap: 78px; box-sizing: border-box; width: 100%; max-width: 644px;
-      margin: 0 auto; padding: 8px 50px calc(15px + env(safe-area-inset-bottom)); }
-    #opening .dock i { flex: 1; height: 48px; background: #f2546b; }
-    #opening .dock i:last-child { background: #22c38e; }
+    #opening { position: fixed; inset: 0; z-index: 9; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; background: #040609; color: #e8edf5;
+      font: 600 17px system-ui, -apple-system, Roboto, sans-serif; text-align: center;
+      touch-action: none; transition: opacity .25s; }
+    /* While it fades, fingers already go to the chart behind it. */
+    #opening.off { opacity: 0; pointer-events: none; }
+    #opening svg { width: 124px; height: 124px; animation: hover 2.6s ease-in-out infinite; }
+    #opening p { margin: 22px 24px 16px; }
+    #opening small { display: block; min-height: 20px; margin: 14px 24px 0; font-size: 13px;
+      font-weight: 400; color: #8b95a3; }
+    #opening .bar { width: 200px; height: 6px; border-radius: 3px; background: #161c27; overflow: hidden; }
+    #opening .bar i { display: block; height: 100%; border-radius: 3px; background: #4aa3ff;
+      transform: scaleX(.04); transform-origin: left; transition: transform 1.2s ease-out; }
+    @keyframes hover { 50% { transform: translateY(-7px); } }
+    @media (prefers-reduced-motion: reduce) { #opening svg { animation: none; } }
   </style>
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
-  <div id="opening" aria-hidden="true">
-    <div class="top"><i></i><i></i><i></i></div>
-    <div class="chart"></div>
-    <div class="dock"><i></i><i></i></div>
+  <div id="opening" role="status">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <defs><radialGradient id="shell" cx=".33" cy=".28" r=".8"><stop offset="0" stop-color="#fff"/>
+        <stop offset=".55" stop-color="#d5dde9"/><stop offset="1" stop-color="#8794a8"/></radialGradient></defs>
+      <ellipse cx="50" cy="97" rx="17" ry="2.2" fill="#2f7fe0" opacity=".45"/>
+      <path d="M50 59C70 59 71 89 50 95C29 89 30 59 50 59Z" fill="url(#shell)"/>
+      <path d="M46.5 68h7L50 73.500zM50 76v5" fill="none" stroke="#5fd4ff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M46 88h8" stroke="#f5a623" stroke-width="1.4" stroke-linecap="round"/>
+      <ellipse cx="22" cy="74" rx="5.500" ry="7.500" fill="url(#shell)"/><ellipse cx="78" cy="74" rx="5.500" ry="7.500" fill="url(#shell)"/>
+      <path d="M50 12V6" stroke="#2a3242" stroke-width="1.6"/><circle cx="50" cy="4.600" r="2.600" fill="#5fd4ff"/>
+      <circle cx="19.500" cy="36" r="6.400" fill="#1a2130" stroke="#5fd4ff"/><circle cx="80.500" cy="36" r="6.400" fill="#1a2130" stroke="#5fd4ff"/>
+      <rect x="21" y="11" width="58" height="46" rx="21" fill="url(#shell)"/>
+      <rect x="27" y="20" width="46" height="29" rx="13" fill="#0a111d"/>
+      <ellipse cx="40" cy="33" rx="4" ry="5" fill="#5fd4ff"/><ellipse cx="60" cy="33" rx="4" ry="5" fill="#5fd4ff"/>
+      <path d="M45 42q5 3.500 10 0" fill="none" stroke="#5fd4ff" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+    <p>Getting your chart ready</p>
+    <div class="bar"><i></i></div>
+    <small></small>
   </div>
   <script>
     (function () {
-      var el = document.getElementById('opening'), kept = {};
+      var el = document.getElementById('opening'), bar = el.querySelector('i'), kept = {};
       try { kept = localStorage; } catch (e) {}
-      // Only for someone who opened Practice here before: a new visitor
-      // sees the sign-in page, so for them the page is just dark.
+      // The bar shows what is really there, never a made-up number.
+      var at = 0.04, parts = { 'canvaskit.js': .1, 'main.dart.js': .4, 'canvaskit.wasm': .25 }, seen = {};
+      function on(x) { at = Math.min(1, at + x); bar.style.transform = 'scaleX(' + at + ')'; }
+      function look() {
+        performance.getEntriesByType('resource').forEach(function (r) {
+          for (var k in parts) if (!seen[k] && r.name.split('?')[0].endsWith(k) && r.responseEnd) { seen[k] = 1; on(parts[k]); }
+        });
+      }
+      var watch = setInterval(look, 300), said = el.querySelector('small');
+      var slow = setTimeout(function () { said.textContent = 'The first time takes a little longer.'; }, 6000);
+      var late = setTimeout(function () { said.textContent = 'Still loading. Your connection may be slow.'; }, 25000);
+      var gone = false;
+      window.appReady = function () {
+        if (gone) return;
+        gone = true;
+        clearInterval(watch); clearTimeout(slow); clearTimeout(late);
+        bar.style.transition = 'none'; bar.style.transform = 'none';
+        el.classList.add('off');
+        setTimeout(function () { el.remove(); }, 260);
+      };
+      window.addEventListener('flutter-first-frame', function () {
+        on(.1);
+        setTimeout(window.appReady, 12000); // never in the way for long
+      });
+      // Practice opens first: its chart is on its way before the app is.
       var year = kept['flutter.practice_year'] || '1';
       if (year && /^#?\/?(simulator)?$/.test(location.hash)) {
-        el.className = 'on';
         var l = document.createElement('link');
         l.rel = 'preload'; l.as = 'fetch'; l.crossOrigin = 'anonymous';
         l.href = 'assets/assets/charts/practice-' + parseInt(year, 10) + '.json';
         document.head.appendChild(l);
       }
-      window.addEventListener('flutter-first-frame', function () { el.remove(); });
     })();
   </script>
   <!--
