@@ -12784,6 +12784,42 @@
       "pack": "intro-m1.mp3",
       "at": 23365,
       "len": 1335
+    },
+    {
+      "lesson": "welcome",
+      "step": 0,
+      "kind": "say",
+      "text": "I am happy you are here!",
+      "raw": "I am happy you are here!",
+      "file": "ac1c4c5cdab7f1c0637939d9.mp3",
+      "ms": 1440,
+      "pack": "welcome.mp3",
+      "at": 1200,
+      "len": 1440
+    },
+    {
+      "lesson": "welcome",
+      "step": 1,
+      "kind": "say",
+      "text": "Follow us to see more videos.",
+      "raw": "Follow us to see more videos.",
+      "file": "f3662b097cb6ce74f0c4b1b7.mp3",
+      "ms": 2055,
+      "pack": "welcome.mp3",
+      "at": 3840,
+      "len": 2055
+    },
+    {
+      "lesson": "welcome",
+      "step": 2,
+      "kind": "say",
+      "text": "Now, let's start!",
+      "raw": "Now, let's start!",
+      "file": "c011916d99916ff55a0ab34e.mp3",
+      "ms": 1393,
+      "pack": "welcome.mp3",
+      "at": 7095,
+      "len": 1393
     }
   ],
   "packs": "voice/packs: one file per lesson, for the web"
