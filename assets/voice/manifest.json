@@ -27140,10 +27140,44 @@
       "text": "Welcome to Module 1! Here's what you'll learn.",
       "raw": "Welcome to Module 1, {name}! Here's what you'll learn.",
       "file": "5b2f0b10ec936bf25aeacbf7.mp3",
-      "ms": 2728,
+      "ms": 2682,
+      "words": [
+        [
+          35,
+          337
+        ],
+        [
+          395,
+          464
+        ],
+        [
+          534,
+          975
+        ],
+        [
+          1033,
+          1382
+        ],
+        [
+          1463,
+          1800
+        ],
+        [
+          1858,
+          2009
+        ],
+        [
+          2090,
+          2218
+        ],
+        [
+          2252,
+          2635
+        ]
+      ],
       "pack": "intro-m1.mp3",
       "at": 1200,
-      "len": 2728
+      "len": 2682
     },
     {
       "lesson": "intro-m1",
@@ -27152,10 +27186,44 @@
       "text": "How the price moves, and who pushes it.",
       "raw": "How the price moves, and who pushes it.",
       "file": "d2a5e98e242115fa54e5fc05.mp3",
-      "ms": 2543,
+      "ms": 2508,
+      "words": [
+        [
+          58,
+          174
+        ],
+        [
+          197,
+          267
+        ],
+        [
+          302,
+          615
+        ],
+        [
+          685,
+          1312
+        ],
+        [
+          1428,
+          1579
+        ],
+        [
+          1602,
+          1741
+        ],
+        [
+          1765,
+          2148
+        ],
+        [
+          2206,
+          2450
+        ]
+      ],
       "pack": "intro-m1.mp3",
-      "at": 5128,
-      "len": 2543
+      "at": 5082,
+      "len": 2508
     },
     {
       "lesson": "intro-m1",
@@ -27164,10 +27232,28 @@
       "text": "What's inside one candle.",
       "raw": "What's inside one candle.",
       "file": "57ce1daa0a9c90b08bf641fc.mp3",
-      "ms": 1509,
+      "ms": 1602,
+      "words": [
+        [
+          23,
+          279
+        ],
+        [
+          337,
+          743
+        ],
+        [
+          789,
+          975
+        ],
+        [
+          1045,
+          1556
+        ]
+      ],
       "pack": "intro-m1.mp3",
-      "at": 8871,
-      "len": 1509
+      "at": 8790,
+      "len": 1602
     },
     {
       "lesson": "intro-m1",
@@ -27176,10 +27262,44 @@
       "text": "The same price, close up or from far.",
       "raw": "The same price, close up or from far.",
       "file": "1e36763d9b4505cb89f682b9.mp3",
-      "ms": 2972,
+      "ms": 2775,
+      "words": [
+        [
+          23,
+          93
+        ],
+        [
+          151,
+          418
+        ],
+        [
+          476,
+          998
+        ],
+        [
+          1184,
+          1474
+        ],
+        [
+          1521,
+          1695
+        ],
+        [
+          1904,
+          2020
+        ],
+        [
+          2101,
+          2276
+        ],
+        [
+          2322,
+          2728
+        ]
+      ],
       "pack": "intro-m1.mp3",
-      "at": 11580,
-      "len": 2972
+      "at": 11592,
+      "len": 2775
     },
     {
       "lesson": "intro-m1",
@@ -27188,10 +27308,36 @@
       "text": "Up, down or sideways: the trend.",
       "raw": "Up, down or sideways: the trend.",
       "file": "fa9b4dd0a5e30af438974739.mp3",
-      "ms": 2554,
+      "ms": 3851,
+      "words": [
+        [
+          23,
+          279
+        ],
+        [
+          913,
+          1146
+        ],
+        [
+          1780,
+          1908
+        ],
+        [
+          1978,
+          2605
+        ],
+        [
+          3190,
+          3248
+        ],
+        [
+          3306,
+          3805
+        ]
+      ],
       "pack": "intro-m1.mp3",
-      "at": 15752,
-      "len": 2554
+      "at": 15567,
+      "len": 3851
     },
     {
       "lesson": "intro-m1",
@@ -27200,10 +27346,40 @@
       "text": "At the end, you'll read any chart.",
       "raw": "At the end, you'll read any chart.",
       "file": "afcacbd92e94c07dc352fd19.mp3",
-      "ms": 2659,
+      "ms": 2519,
+      "words": [
+        [
+          35,
+          197
+        ],
+        [
+          267,
+          441
+        ],
+        [
+          511,
+          1103
+        ],
+        [
+          1161,
+          1335
+        ],
+        [
+          1382,
+          1614
+        ],
+        [
+          1672,
+          1904
+        ],
+        [
+          1962,
+          2461
+        ]
+      ],
       "pack": "intro-m1.mp3",
-      "at": 19507,
-      "len": 2659
+      "at": 20618,
+      "len": 2519
     },
     {
       "lesson": "intro-m1",
@@ -27212,10 +27388,24 @@
       "text": "Ready? Let's go!",
       "raw": "Ready? Let's go!",
       "file": "c68f8d6fb6d86e28cd91d49d.mp3",
-      "ms": 1335,
+      "ms": 1324,
+      "words": [
+        [
+          35,
+          372
+        ],
+        [
+          464,
+          789
+        ],
+        [
+          894,
+          1300
+        ]
+      ],
       "pack": "intro-m1.mp3",
-      "at": 23365,
-      "len": 1335
+      "at": 24337,
+      "len": 1324
     },
     {
       "lesson": "welcome",
